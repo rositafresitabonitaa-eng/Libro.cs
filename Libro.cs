@@ -1,4 +1,3 @@
-# Libro.cs
 public class Libro
 {
     public string Titulo { get; set; }
